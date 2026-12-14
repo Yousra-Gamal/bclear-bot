@@ -1,0 +1,9 @@
+# Light install: enough to run the bot on a small free host (RETRIEVAL=full, the default).
+groq
+python-telegram-bot>=22
+fastapi
+uvicorn
+pandas
+openpyxl
+numpy
+python-dotenv

@@ -1,0 +1,4 @@
+# Adds semantic search (RETRIEVAL=e5). Needs about 2 GB of RAM: use Colab, Kaggle, or your own computer.
+-r requirements.txt
+sentence-transformers
+faiss-cpu
